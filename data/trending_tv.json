@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:24:07.108774+00:00",
+  "generated_at": "2026-12-11T20:36:29.127945+00:00",
   "content_type": "tv",
   "count": 200,
   "items": [
@@ -14,14 +14,14 @@
       "tmdb_id": 5920,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 270,
+      "view_count": 272,
       "created_at": "2026-06-16T23:00:25.027992"
     },
     {
       "tmdb_id": 1402,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 257,
+      "view_count": 259,
       "created_at": "2026-06-16T23:24:43.28167"
     },
     {
@@ -35,7 +35,7 @@
       "tmdb_id": 85077,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 213,
+      "view_count": 214,
       "created_at": "2026-06-27T20:35:54.23265"
     },
     {
@@ -46,18 +46,18 @@
       "created_at": "2026-06-14T14:57:33.02915"
     },
     {
+      "tmdb_id": 306956,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 160,
+      "created_at": "2026-06-15T01:28:08.725807"
+    },
+    {
       "tmdb_id": 108978,
       "imdb_id": "tt9288030",
       "content_type": "tv",
       "view_count": 160,
       "created_at": "2026-06-14T06:53:11.106083"
-    },
-    {
-      "tmdb_id": 306956,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 157,
-      "created_at": "2026-06-15T01:28:08.725807"
     },
     {
       "tmdb_id": 138502,
@@ -109,18 +109,18 @@
       "created_at": "2026-06-20T18:02:46.546624"
     },
     {
+      "tmdb_id": 31910,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 104,
+      "created_at": "2026-06-13T21:50:51.482664"
+    },
+    {
       "tmdb_id": 60625,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 104,
       "created_at": "2026-06-14T20:34:52.86879"
-    },
-    {
-      "tmdb_id": 31910,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 102,
-      "created_at": "2026-06-13T21:50:51.482664"
     },
     {
       "tmdb_id": 252,
@@ -130,18 +130,25 @@
       "created_at": "2026-06-14T06:06:53.016722"
     },
     {
+      "tmdb_id": 44217,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 98,
+      "created_at": "2026-06-15T01:30:43.92757"
+    },
+    {
+      "tmdb_id": 1622,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 97,
+      "created_at": "2026-06-14T23:27:16.98258"
+    },
+    {
       "tmdb_id": 97546,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 97,
       "created_at": "2026-06-29T19:38:44.356159"
-    },
-    {
-      "tmdb_id": 44217,
-      "imdb_id": "tt2306299",
-      "content_type": "tv",
-      "view_count": 97,
-      "created_at": "2026-06-15T01:30:43.92757"
     },
     {
       "tmdb_id": 83295,
@@ -151,24 +158,17 @@
       "created_at": "2026-06-15T01:40:10.243752"
     },
     {
-      "tmdb_id": 1622,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 93,
-      "created_at": "2026-06-14T23:27:16.98258"
-    },
-    {
       "tmdb_id": 1416,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 93,
+      "view_count": 95,
       "created_at": "2026-06-14T18:12:09.915407"
     },
     {
       "tmdb_id": 153312,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 91,
+      "view_count": 92,
       "created_at": "2026-06-20T15:31:44.896293"
     },
     {
@@ -242,6 +242,20 @@
       "created_at": "2026-06-15T20:30:26.965581"
     },
     {
+      "tmdb_id": 211288,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 77,
+      "created_at": "2026-06-14T16:42:47.566818"
+    },
+    {
+      "tmdb_id": 2691,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 77,
+      "created_at": "2026-06-14T17:26:16.455837"
+    },
+    {
       "tmdb_id": 2692,
       "imdb_id": "",
       "content_type": "tv",
@@ -254,20 +268,6 @@
       "content_type": "tv",
       "view_count": 77,
       "created_at": "2026-07-15T01:18:39.723701"
-    },
-    {
-      "tmdb_id": 2691,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 76,
-      "created_at": "2026-06-14T17:26:16.455837"
-    },
-    {
-      "tmdb_id": 211288,
-      "imdb_id": "tt13875494",
-      "content_type": "tv",
-      "view_count": 76,
-      "created_at": "2026-06-14T16:42:47.566818"
     },
     {
       "tmdb_id": 67178,
@@ -287,7 +287,7 @@
       "tmdb_id": 456,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 73,
+      "view_count": 74,
       "created_at": "2026-06-08T03:22:10.135248"
     },
     {
@@ -298,6 +298,13 @@
       "created_at": "2026-06-19T23:42:01.287293"
     },
     {
+      "tmdb_id": 2288,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 72,
+      "created_at": "2026-06-28T16:10:52.004148"
+    },
+    {
       "tmdb_id": 286709,
       "imdb_id": "",
       "content_type": "tv",
@@ -305,18 +312,18 @@
       "created_at": "2026-06-26T15:28:24.301751"
     },
     {
+      "tmdb_id": 34307,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 70,
+      "created_at": "2026-06-14T01:34:20.409871"
+    },
+    {
       "tmdb_id": 84773,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 68,
+      "view_count": 69,
       "created_at": "2026-06-17T21:42:24.551486"
-    },
-    {
-      "tmdb_id": 2288,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 68,
-      "created_at": "2026-06-28T16:10:52.004148"
     },
     {
       "tmdb_id": 65334,
@@ -352,13 +359,6 @@
       "content_type": "tv",
       "view_count": 66,
       "created_at": "2026-07-28T21:24:53.400054"
-    },
-    {
-      "tmdb_id": 34307,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 64,
-      "created_at": "2026-06-14T01:34:20.409871"
     },
     {
       "tmdb_id": 1973,
@@ -403,6 +403,13 @@
       "created_at": "2026-06-14T23:01:27.067637"
     },
     {
+      "tmdb_id": 85552,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 59,
+      "created_at": "2026-06-15T03:35:14.480504"
+    },
+    {
       "tmdb_id": 77169,
       "imdb_id": "",
       "content_type": "tv",
@@ -415,13 +422,6 @@
       "content_type": "tv",
       "view_count": 59,
       "created_at": "2026-06-14T02:06:10.440229"
-    },
-    {
-      "tmdb_id": 85552,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 58,
-      "created_at": "2026-06-15T03:35:14.480504"
     },
     {
       "tmdb_id": 277439,
@@ -473,11 +473,25 @@
       "created_at": "2026-06-15T14:03:54.425121"
     },
     {
+      "tmdb_id": 84958,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 53,
+      "created_at": "2026-07-12T13:26:23.841032"
+    },
+    {
       "tmdb_id": 70523,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 53,
       "created_at": "2026-06-04T21:51:04.185421"
+    },
+    {
+      "tmdb_id": 259909,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 52,
+      "created_at": "2026-08-15T00:56:56.613751"
     },
     {
       "tmdb_id": 299167,
@@ -487,18 +501,18 @@
       "created_at": "2026-06-14T13:40:15.404825"
     },
     {
-      "tmdb_id": 259909,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 50,
-      "created_at": "2026-08-15T00:56:56.613751"
-    },
-    {
       "tmdb_id": 262388,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 50,
       "created_at": "2026-06-21T21:00:46.011764"
+    },
+    {
+      "tmdb_id": 60735,
+      "imdb_id": "tt3107288",
+      "content_type": "tv",
+      "view_count": 49,
+      "created_at": "2026-06-24T19:09:20.894082"
     },
     {
       "tmdb_id": 68073,
@@ -508,18 +522,18 @@
       "created_at": "2026-07-02T20:17:52.147474"
     },
     {
-      "tmdb_id": 84958,
+      "tmdb_id": 58841,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 48,
-      "created_at": "2026-07-12T13:26:23.841032"
+      "view_count": 47,
+      "created_at": "2026-06-16T05:27:06.587709"
     },
     {
-      "tmdb_id": 60735,
+      "tmdb_id": 1405,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 48,
-      "created_at": "2026-06-24T19:09:20.894082"
+      "view_count": 46,
+      "created_at": "2026-06-21T13:29:46.54692"
     },
     {
       "tmdb_id": 79744,
@@ -529,13 +543,6 @@
       "created_at": "2026-06-14T03:08:22.402741"
     },
     {
-      "tmdb_id": 58841,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 46,
-      "created_at": "2026-06-16T05:27:06.587709"
-    },
-    {
       "tmdb_id": 103516,
       "imdb_id": "",
       "content_type": "tv",
@@ -543,11 +550,11 @@
       "created_at": "2026-07-12T06:13:36.406558"
     },
     {
-      "tmdb_id": 1405,
+      "tmdb_id": 37854,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 45,
-      "created_at": "2026-06-21T13:29:46.54692"
+      "created_at": "2026-06-15T14:09:07.140793"
     },
     {
       "tmdb_id": 69478,
@@ -578,13 +585,6 @@
       "created_at": "2026-06-23T20:33:24.966367"
     },
     {
-      "tmdb_id": 37854,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 44,
-      "created_at": "2026-06-15T14:09:07.140793"
-    },
-    {
       "tmdb_id": 31132,
       "imdb_id": "",
       "content_type": "tv",
@@ -597,6 +597,13 @@
       "content_type": "tv",
       "view_count": 44,
       "created_at": "2026-06-27T04:57:59.971402"
+    },
+    {
+      "tmdb_id": 2734,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 43,
+      "created_at": "2026-06-15T23:10:52.920933"
     },
     {
       "tmdb_id": 1400,
@@ -627,11 +634,18 @@
       "created_at": "2026-06-23T03:12:31.016512"
     },
     {
-      "tmdb_id": 2734,
+      "tmdb_id": 110562,
       "imdb_id": "",
       "content_type": "tv",
-      "view_count": 42,
-      "created_at": "2026-06-15T23:10:52.920933"
+      "view_count": 41,
+      "created_at": "2026-06-16T22:53:37.353814"
+    },
+    {
+      "tmdb_id": 292741,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 41,
+      "created_at": "2026-10-31T15:27:54.958177"
     },
     {
       "tmdb_id": 12971,
@@ -660,13 +674,6 @@
       "content_type": "tv",
       "view_count": 41,
       "created_at": "2026-06-30T09:08:38.574134"
-    },
-    {
-      "tmdb_id": 292741,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 40,
-      "created_at": "2026-10-31T15:27:54.958177"
     },
     {
       "tmdb_id": 196322,
@@ -702,6 +709,20 @@
       "content_type": "tv",
       "view_count": 40,
       "created_at": "2026-07-21T20:20:09.696682"
+    },
+    {
+      "tmdb_id": 62650,
+      "imdb_id": "tt4655480",
+      "content_type": "tv",
+      "view_count": 39,
+      "created_at": "2026-06-28T01:35:29.359537"
+    },
+    {
+      "tmdb_id": 103540,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 39,
+      "created_at": "2026-06-14T15:34:03.000235"
     },
     {
       "tmdb_id": 157950,
@@ -744,6 +765,13 @@
       "content_type": "tv",
       "view_count": 39,
       "created_at": "2026-08-26T16:27:58.322811"
+    },
+    {
+      "tmdb_id": 224330,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 38,
+      "created_at": "2026-11-04T14:38:48.143913"
     },
     {
       "tmdb_id": 290856,
@@ -802,27 +830,6 @@
       "created_at": "2026-06-14T09:21:45.278543"
     },
     {
-      "tmdb_id": 62650,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 37,
-      "created_at": "2026-06-28T01:35:29.359537"
-    },
-    {
-      "tmdb_id": 224330,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 37,
-      "created_at": "2026-11-04T14:38:48.143913"
-    },
-    {
-      "tmdb_id": 110562,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 37,
-      "created_at": "2026-06-16T22:53:37.353814"
-    },
-    {
       "tmdb_id": 322430,
       "imdb_id": "",
       "content_type": "tv",
@@ -835,6 +842,13 @@
       "content_type": "tv",
       "view_count": 37,
       "created_at": "2026-06-14T18:16:52.11109"
+    },
+    {
+      "tmdb_id": 253372,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 36,
+      "created_at": "2026-07-24T16:57:43.606176"
     },
     {
       "tmdb_id": 245927,
@@ -863,13 +877,6 @@
       "content_type": "tv",
       "view_count": 35,
       "created_at": "2026-06-14T01:07:07.37612"
-    },
-    {
-      "tmdb_id": 253372,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 35,
-      "created_at": "2026-07-24T16:57:43.606176"
     },
     {
       "tmdb_id": 301412,
@@ -914,11 +921,11 @@
       "created_at": "2026-06-14T02:07:07.271799"
     },
     {
-      "tmdb_id": 103540,
+      "tmdb_id": 73223,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 34,
-      "created_at": "2026-06-14T15:34:03.000235"
+      "created_at": "2026-06-17T01:45:29.708784"
     },
     {
       "tmdb_id": 66732,
@@ -954,13 +961,6 @@
       "content_type": "tv",
       "view_count": 34,
       "created_at": "2026-07-13T22:09:30.148166"
-    },
-    {
-      "tmdb_id": 73223,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 33,
-      "created_at": "2026-06-17T01:45:29.708784"
     },
     {
       "tmdb_id": 2762,
@@ -1019,6 +1019,27 @@
       "created_at": "2026-07-08T16:25:19.203654"
     },
     {
+      "tmdb_id": 254630,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 31,
+      "created_at": "2026-11-14T22:46:11.77915"
+    },
+    {
+      "tmdb_id": 1398,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 31,
+      "created_at": "2026-06-30T05:16:06.264874"
+    },
+    {
+      "tmdb_id": 171802,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 31,
+      "created_at": "2026-08-01T20:43:59.88996"
+    },
+    {
       "tmdb_id": 289763,
       "imdb_id": "",
       "content_type": "tv",
@@ -1054,13 +1075,6 @@
       "created_at": "2026-06-24T21:27:06.155838"
     },
     {
-      "tmdb_id": 254630,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 30,
-      "created_at": "2026-11-14T22:46:11.77915"
-    },
-    {
       "tmdb_id": 95396,
       "imdb_id": "",
       "content_type": "tv",
@@ -1075,18 +1089,11 @@
       "created_at": "2026-06-14T19:17:04.503823"
     },
     {
-      "tmdb_id": 171802,
+      "tmdb_id": 2440,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 29,
-      "created_at": "2026-08-01T20:43:59.88996"
-    },
-    {
-      "tmdb_id": 1398,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 29,
-      "created_at": "2026-06-30T05:16:06.264874"
+      "created_at": "2026-07-23T01:32:26.22226"
     },
     {
       "tmdb_id": 4616,
@@ -1122,6 +1129,20 @@
       "content_type": "tv",
       "view_count": 29,
       "created_at": "2026-06-29T15:20:02.130091"
+    },
+    {
+      "tmdb_id": 4087,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 28,
+      "created_at": "2026-06-14T02:16:33.043083"
+    },
+    {
+      "tmdb_id": 219826,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 28,
+      "created_at": "2026-07-13T01:03:47.474075"
     },
     {
       "tmdb_id": 44006,
@@ -1173,27 +1194,6 @@
       "created_at": "2026-06-15T00:40:01.596193"
     },
     {
-      "tmdb_id": 2440,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 27,
-      "created_at": "2026-07-23T01:32:26.22226"
-    },
-    {
-      "tmdb_id": 4087,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 27,
-      "created_at": "2026-06-14T02:16:33.043083"
-    },
-    {
-      "tmdb_id": 219826,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 27,
-      "created_at": "2026-07-13T01:03:47.474075"
-    },
-    {
       "tmdb_id": 303143,
       "imdb_id": "",
       "content_type": "tv",
@@ -1236,6 +1236,27 @@
       "created_at": "2026-06-15T00:51:46.625659"
     },
     {
+      "tmdb_id": 333101,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 26,
+      "created_at": "2026-10-29T01:54:11.772004"
+    },
+    {
+      "tmdb_id": 14424,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 26,
+      "created_at": "2026-06-23T21:10:21.044545"
+    },
+    {
+      "tmdb_id": 4937,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 26,
+      "created_at": "2026-07-04T12:29:15.76369"
+    },
+    {
       "tmdb_id": 1215,
       "imdb_id": "",
       "content_type": "tv",
@@ -1257,18 +1278,25 @@
       "created_at": "2026-07-31T00:34:21.879259"
     },
     {
-      "tmdb_id": 14424,
+      "tmdb_id": 873,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 25,
-      "created_at": "2026-06-23T21:10:21.044545"
+      "created_at": "2026-06-14T21:23:44.40335"
     },
     {
-      "tmdb_id": 4937,
+      "tmdb_id": 75219,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 25,
-      "created_at": "2026-07-04T12:29:15.76369"
+      "created_at": "2026-06-20T16:34:32.289016"
+    },
+    {
+      "tmdb_id": 95557,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 25,
+      "created_at": "2026-06-14T09:58:50.790479"
     },
     {
       "tmdb_id": 4331,
@@ -1290,13 +1318,6 @@
       "content_type": "tv",
       "view_count": 25,
       "created_at": "2026-07-14T21:59:05.720723"
-    },
-    {
-      "tmdb_id": 333101,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 25,
-      "created_at": "2026-10-29T01:54:11.772004"
     },
     {
       "tmdb_id": 2875,
@@ -1334,11 +1355,25 @@
       "created_at": "2026-06-18T22:53:30.826961"
     },
     {
-      "tmdb_id": 75219,
+      "tmdb_id": 71446,
       "imdb_id": "",
       "content_type": "tv",
       "view_count": 24,
-      "created_at": "2026-06-20T16:34:32.289016"
+      "created_at": "2026-06-21T15:00:33.019839"
+    },
+    {
+      "tmdb_id": 126027,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 24,
+      "created_at": "2026-07-16T18:06:42.067369"
+    },
+    {
+      "tmdb_id": 1269,
+      "imdb_id": "",
+      "content_type": "tv",
+      "view_count": 24,
+      "created_at": "2026-07-10T23:26:15.548078"
     },
     {
       "tmdb_id": 236235,
@@ -1355,20 +1390,6 @@
       "created_at": "2026-06-21T20:51:58.730735"
     },
     {
-      "tmdb_id": 873,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 24,
-      "created_at": "2026-06-14T21:23:44.40335"
-    },
-    {
-      "tmdb_id": 95557,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 24,
-      "created_at": "2026-06-14T09:58:50.790479"
-    },
-    {
       "tmdb_id": 4607,
       "imdb_id": "",
       "content_type": "tv",
@@ -1381,27 +1402,6 @@
       "content_type": "tv",
       "view_count": 24,
       "created_at": "2026-06-14T14:46:29.85745"
-    },
-    {
-      "tmdb_id": 1404,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 24,
-      "created_at": "2026-07-15T22:10:28.762326"
-    },
-    {
-      "tmdb_id": 97400,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 24,
-      "created_at": "2026-06-08T21:57:51.588841"
-    },
-    {
-      "tmdb_id": 202555,
-      "imdb_id": "",
-      "content_type": "tv",
-      "view_count": 24,
-      "created_at": "2026-06-23T10:33:09.278635"
     }
   ]
 }
