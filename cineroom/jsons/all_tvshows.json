@@ -1,5 +1,58 @@
 [
   {
+    "tmdb_id": 224377,
+    "popularity": 668.136,
+    "imdb_id": "tt13918446",
+    "original_title": "Harry Potter",
+    "title": "Harry Potter",
+    "romaji_title": null,
+    "rating": 7.9,
+    "classification": "10",
+    "year": 2026,
+    "premiered": "2026-12-25",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Harry Potter não tem nada de especial. Ou pelo menos é o que sua tia Petúnia lhe diz. Mas quando uma misteriosa carta de admissão para a Escola de Magia e Bruxaria de Hogwarts chega, ela abre as portas para um mundo secreto de magia, amizade e aventura. Contudo, por trás dos muros encantados de Hogwarts, escondem-se segredos sombrios. Harry precisa encontrar a coragem para provar seu valor contra o maior bruxo das trevas de todos os tempos.",
+    "poster": "https://image.tmdb.org/t/p/w500/vJLjWhhhGNXtHZktXGB1QkzVTTE.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/yTcHEkmlwsB1sTnUs8SZN89tQwh.png",
+    "studio": [
+      "HBO"
+    ],
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "providers": [
+      "HBO Max",
+      "Claro tv+",
+      "HBO Max Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-25",
+    "first_air_date": "2026-12-25",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 424,
+    "keywords": [
+      "scotland",
+      "based on novel or book",
+      "magic",
+      "castle",
+      "friendship",
+      "coming of age",
+      "school",
+      "orphan",
+      "based on children's book",
+      "witchcraft",
+      "group of friends",
+      "wizard",
+      "preparatory school",
+      "magic world"
+    ]
+  },
+  {
     "tmdb_id": 2734,
     "popularity": 271.7284,
     "imdb_id": "tt0203259",
@@ -13758,6 +13811,52 @@
     ],
     "classification": "16",
     "vote_count": 6961
+  },
+  {
+    "tmdb_id": 302987,
+    "popularity": 47.0887,
+    "imdb_id": "tt47963072",
+    "original_title": "기프트",
+    "title": "Presente",
+    "romaji_title": null,
+    "rating": 8.0,
+    "classification": "TV-14",
+    "year": 2026,
+    "premiered": "2026-12-05",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Quando um técnico em dificuldades adquire um talento incomum para prever o futuro do beisebol, ele assume a tarefa de levar um time de ensino médio em declínio à vitória.",
+    "poster": "https://image.tmdb.org/t/p/w500/dGrbl1IeozpIZxCFyX7szPsN95s.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/nimLVyK7LQJEMhfnPBMv98sGXAw.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/cqjsTBNgUybFSqqjHNwhyd5G09X.png",
+    "studio": [
+      "tvN"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-27",
+    "first_air_date": "2026-12-05",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "baseball",
+      "sports",
+      "high school",
+      "talent search",
+      "team building",
+      "based on webcomic or webtoon",
+      "supernatural ability",
+      "baseball coach",
+      "teen"
+    ]
   },
   {
     "tmdb_id": 62110,
@@ -37825,6 +37924,43 @@
       "double life",
       "1970s"
     ]
+  },
+  {
+    "tmdb_id": 313172,
+    "popularity": 20.6916,
+    "imdb_id": "tt39640519",
+    "original_title": "चुंबक",
+    "title": "Como uma Família",
+    "romaji_title": null,
+    "rating": 5.2,
+    "classification": "12",
+    "year": 2026,
+    "premiered": "2026-09-10",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Cinco famílias excêntricas vivem lado a lado na Comunidade de Chumbak. Lá, conflitos caóticos e situações hilárias fazem com que cada dia seja um novo capítulo.",
+    "poster": "https://image.tmdb.org/t/p/w500/sHDLGakFzajU03OlsQOxxzCXwep.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2N1kH7314XUfMw80iLZh1d2UoHY.jpg",
+    "clearlogo": "",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Comédia",
+      "Família"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 16,
+    "status": "Returning Series",
+    "last_air_date": "2026-10-01",
+    "first_air_date": "2026-09-10",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
   },
   {
     "tmdb_id": 279446,
@@ -62066,6 +62202,47 @@
     ]
   },
   {
+    "tmdb_id": 343253,
+    "popularity": 13.8805,
+    "imdb_id": "tt52101992",
+    "original_title": "TIMBERLAKE",
+    "title": "TIMBERLAKE",
+    "romaji_title": null,
+    "rating": 6.167,
+    "classification": "14",
+    "year": 2026,
+    "premiered": "2026-12-10",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Após 30 anos de sucesso extraordinário e exposição constante, Justin Timberlake reflete sobre sua vida atual e encara as polêmicas, as manchetes e o preço de nunca parar.",
+    "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/99DfXjzMpG3YuQy59YFVeII5FcL.png",
+    "studio": [
+      "Apple TV"
+    ],
+    "genres": [
+      "Documentário"
+    ],
+    "providers": [
+      "Apple TV",
+      "Apple TV Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 4,
+    "status": "Ended",
+    "last_air_date": "2026-12-22",
+    "first_air_date": "2026-12-10",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 9,
+    "keywords": [
+      "musician",
+      "miniseries",
+      "portrait of an artist",
+      "music documentary"
+    ]
+  },
+  {
     "tmdb_id": 82104,
     "popularity": 13.875,
     "imdb_id": "tt8295472",
@@ -64486,6 +64663,48 @@
       "banishment",
       "anime",
       "based on light novel"
+    ]
+  },
+  {
+    "tmdb_id": 303552,
+    "popularity": 13.3976,
+    "imdb_id": "tt50164002",
+    "original_title": "대리수능",
+    "title": "O Substituto",
+    "romaji_title": null,
+    "rating": 8.0,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-11-23",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "De baixa renda, um aluno brilhante se torna bolsista de uma escola particular de prestígio. No entanto, enquanto tenta escapar da pobreza usando os seus dons acadêmicos, ele acaba envolvido em um esquema ilegal: fazer provas no lugar de alunos ricos.",
+    "poster": "https://image.tmdb.org/t/p/w500/oz3eIoEpmPqeu0qvaylynGbxCL5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/mcxtD0PEvUne7m2mNPIMk79I4Uv.png",
+    "studio": [
+      "TVING"
+    ],
+    "genres": [
+      "Crime",
+      "Mistério",
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 10,
+    "status": "Ended",
+    "last_air_date": "2026-12-21",
+    "first_air_date": "2026-11-23",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 6,
+    "keywords": [
+      "examination",
+      "high school",
+      "stand-in",
+      "students relationship",
+      "suspense thriller",
+      "crime"
     ]
   },
   {
@@ -73771,6 +73990,43 @@
     "vote_count": 42
   },
   {
+    "tmdb_id": 344317,
+    "popularity": 11.6634,
+    "imdb_id": "tt52775411",
+    "original_title": "High Korea: 약한 사람들",
+    "title": "Sob Influência: A Coreia das Drogas",
+    "romaji_title": null,
+    "rating": 7.6,
+    "classification": "16",
+    "year": 2026,
+    "premiered": "2026-12-29",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Drogas entregues na porta de casa em apenas 30 minutos. Descubra a dura realidade da alarmante crise de drogas na Coreia do Sul nesta série documental perturbadora.",
+    "poster": "https://image.tmdb.org/t/p/w500/2CRS8avK4a29JwjqmSfPp0Djn40.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/34xPAHffbAhTtmGjcf8PleaPEMz.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/trABykF3ORQqFH8hhoHyVYddNTp.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Documentário",
+      "Crime"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 7,
+    "status": "Ended",
+    "last_air_date": "2026-12-29",
+    "first_air_date": "2026-12-29",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
+  },
+  {
     "tmdb_id": 216082,
     "popularity": 11.6599,
     "imdb_id": "tt23872886",
@@ -79573,6 +79829,48 @@
     "keywords": [
       "law firm",
       "workplace comedy"
+    ]
+  },
+  {
+    "tmdb_id": 249037,
+    "popularity": 10.7866,
+    "imdb_id": "tt30495117",
+    "original_title": "The Twin",
+    "title": "O Gêmeo",
+    "romaji_title": null,
+    "rating": 8.2,
+    "classification": "14",
+    "year": 2027,
+    "premiered": "2027-01-01",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Após um trágico acidente, um homem desesperado recorre ao irmão gêmeo distante e à cunhada, desencadeando uma série de acontecimentos devastadores.",
+    "poster": "https://image.tmdb.org/t/p/w500/hi3ElruL8XVwe6cBmKFpBsnFNd5.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/jVngpjvlTHJBCIejlGCPjkRZGA4.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/hMAooyn1UvMKI6DuEi7yCTMAQMK.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 6,
+    "status": "Ended",
+    "last_air_date": null,
+    "first_air_date": "2027-01-01",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 8,
+    "keywords": [
+      "miniseries",
+      "dual role",
+      "loveless marriage",
+      "identical twin",
+      "estranged brother",
+      "based on tv series",
+      "secret romance"
     ]
   },
   {
@@ -85846,6 +86144,50 @@
     ]
   },
   {
+    "tmdb_id": 336654,
+    "popularity": 9.6936,
+    "imdb_id": "tt43650454",
+    "original_title": "彼女の友達",
+    "title": "My Girlfriend's Friend",
+    "romaji_title": null,
+    "rating": 5.7,
+    "classification": "18",
+    "year": 2026,
+    "premiered": "2026-10-05",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Pela primeira vez na vida, tenho uma namorada. Mas a amiga dela me tenta com um corpo tão sedutor... O que você faria se a amiga da sua namorada desse em cima de você assim?",
+    "poster": "https://image.tmdb.org/t/p/w500/rT7WxYIaecmLPzbelYcij27E1Nj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
+    "clearlogo": "",
+    "studio": [
+      "TOKYO MX"
+    ],
+    "genres": [
+      "Animação",
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-21",
+    "first_air_date": "2026-10-05",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "infidelity",
+      "seduction",
+      "romance",
+      "based on manga",
+      "temptation",
+      "school life",
+      "anime",
+      "japanese high school",
+      "erotica"
+    ]
+  },
+  {
     "tmdb_id": 283692,
     "popularity": 9.6903,
     "imdb_id": "tt41298100",
@@ -90946,6 +91288,44 @@
     "vote_count": 102
   },
   {
+    "tmdb_id": 324335,
+    "popularity": 8.8783,
+    "imdb_id": "tt41276849",
+    "original_title": "岩元先輩ノ推薦",
+    "title": "Recommendations from Iwamoto-Senpai",
+    "romaji_title": null,
+    "rating": 5.5,
+    "classification": "16",
+    "year": 2026,
+    "premiered": "2026-07-04",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "No início do séc. XX, Kodo Iwamoto, um estudante de uma prestigiosa academia militar que investiga incidente sobrenaturais, é enviado a uma misteriosa cidade onde há neve preta. Kodo encontra em seu caminho um jovem com habilidades extraordinárias e o recruta para a sua academia. Assim, juntos trilham o Japão solucionando mistérios e buscando outros com habilidades sobrenaturais.",
+    "poster": "https://image.tmdb.org/t/p/w500/kkK5nwGKtsFj4r6GnH1meNi6V0G.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/wqRNyl1Qrj6ckeJMdCbVyZqdqSl.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/87kwfjMHH8cSPqNEHadcWsGGm2f.png",
+    "studio": [
+      "TOKYO MX"
+    ],
+    "genres": [
+      "Animação",
+      "Mistério",
+      "Sci-Fi & Fantasy"
+    ],
+    "providers": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Ended",
+    "last_air_date": "2026-09-19",
+    "first_air_date": "2026-07-04",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 6,
+    "keywords": []
+  },
+  {
     "tmdb_id": 292516,
     "popularity": 8.8719,
     "imdb_id": "tt34995624",
@@ -91397,6 +91777,58 @@
       "criminal investigation",
       "special agent",
       "police procedural"
+    ]
+  },
+  {
+    "tmdb_id": 316551,
+    "popularity": 8.7551,
+    "imdb_id": "tt41295113",
+    "original_title": "Battle Spirits [Re] 絶界の空",
+    "title": "Battle Spirits [Re] ZEKKAI NO KU",
+    "romaji_title": null,
+    "rating": 6.8,
+    "classification": "14",
+    "year": 2026,
+    "premiered": "2026-10-06",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Keio 3, Hinomoto, Eito. Enquanto o período Bakumatsu mergulha o Japão no caos, o jovem Kuu Bashin sonha em se tornar mais forte através do Standard Battle Spirits. Seu mundo muda ao encontrar Ajara Zetsu, um samurai errante e formidável Eternal Battler perseguido por forças anti-xogunato. Quando os mundos do Standard e do Eternal Battle colidem, Kuu é arrastado para a jornada de Zetsu — e põe a história em movimento.",
+    "poster": "https://image.tmdb.org/t/p/w500/1lATIjNfnDshZQAElqRJeViqsi3.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9V4zVVKqy7g2n6Vxts2DmXxuPiU.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/aJTV6IPzES9zpDMeklnLTXcb3CD.png",
+    "studio": [
+      "TOKYO MX"
+    ],
+    "genres": [
+      "Animação",
+      "Kids",
+      "Sci-Fi & Fantasy",
+      "Action & Adventure"
+    ],
+    "providers": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 24,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-22",
+    "first_air_date": "2026-10-06",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "japan",
+      "card game",
+      "historical fiction",
+      "edo period",
+      "shounen",
+      "anime",
+      "trading card game",
+      "card battle",
+      "based on card game",
+      "monsters",
+      "historical fantasy",
+      "sword and sandal"
     ]
   },
   {
@@ -100602,6 +101034,48 @@
     ]
   },
   {
+    "tmdb_id": 316891,
+    "popularity": 7.2555,
+    "imdb_id": "tt43691365",
+    "original_title": "塩対応の佐藤さんが俺にだけ甘い",
+    "title": "The Cold Sato-san is Only Sweet to Me",
+    "romaji_title": null,
+    "rating": 5.714,
+    "classification": "12",
+    "year": 2026,
+    "premiered": "2026-10-06",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Apesar de sua postura fria, Koharu Sato começa a mostrar sua verdadeira personalidade a uma colega de classe após um encontro casual.",
+    "poster": "https://image.tmdb.org/t/p/w500/c1YUQPXPLf9jJLGRFxUD9fOLQ6t.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ukHKDQO3ILHEAsZ6uXRCeT7tKlO.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/x7SnoIng0q5GyAO9AN8QhX6JPEi.png",
+    "studio": [
+      "AT-X"
+    ],
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "providers": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-22",
+    "first_air_date": "2026-10-06",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 7,
+    "keywords": [
+      "romcom",
+      "romance",
+      "anime",
+      "based on light novel"
+    ]
+  },
+  {
     "tmdb_id": 242326,
     "popularity": 7.254,
     "imdb_id": "tt31183823",
@@ -101357,6 +101831,45 @@
       "translator",
       "gay romance",
       "boys' love (bl)"
+    ]
+  },
+  {
+    "tmdb_id": 340516,
+    "popularity": 7.174,
+    "imdb_id": "tt39444596",
+    "original_title": "En diciembre llegaban las brisas",
+    "title": "Em Dezembro Chegavam as Brisas",
+    "romaji_title": null,
+    "rating": 9.1,
+    "classification": "18",
+    "year": 2026,
+    "premiered": "2026-12-04",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Nesta história sobre o amor entre amigas, quatro mulheres da alta sociedade colombiana desafiam as normas e descobrem que desejar é criar o próprio destino.",
+    "poster": "https://image.tmdb.org/t/p/w500/gA8RGGw1liKOKqyLIAZwazkMDZS.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/4Mmzj6FzKNHRGk4awouD9MwRL14.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/oj45HsNXTorJrEwdmOgTH1rF2Sk.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-04",
+    "first_air_date": "2026-12-04",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "based on novel or book",
+      "high society"
     ]
   },
   {
@@ -106833,6 +107346,80 @@
     "vote_count": 147
   },
   {
+    "tmdb_id": 301139,
+    "popularity": 6.4102,
+    "imdb_id": "tt43691424",
+    "original_title": "#ゾンビさがしてます",
+    "title": "#I'm Looking for a Zombie",
+    "romaji_title": null,
+    "rating": 6.7,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-10-03",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Treze anos após o “Dia Vermelho”, quando 90% da humanidade foi infectada e morta por uma misteriosa doença infecciosa, os sobreviventes viviam em aldeias isoladas, longe das cidades. Aki, que faz parte de uma nova geração que não se lembra de nada do mundo antes de sua destruição, parte com seus amigos próximos Haru e Natsuki para deixar a vila em busca de seu pai desaparecido. O mundo exterior, infestado de zumbis, é vasto e belo! O que eles pretendem fazer nessa situação desesperadora?",
+    "poster": "https://image.tmdb.org/t/p/w500/7yEn75Zku75ZAt2RtxntLf9S5So.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/yeRnq9N1HkZHXRxeyUec5lTLpfp.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/1SMygZPB6m392uOgvixy0OyijUJ.png",
+    "studio": [
+      "HTB",
+      "tv asahi",
+      "Nagoya TV",
+      "KBC",
+      "ABC TV",
+      "NCC",
+      "OAB",
+      "ABA",
+      "Niigata Television Network 21",
+      "khb",
+      "KFB",
+      "HOME",
+      "KSB",
+      "Kagoshima Broadcasting",
+      "Iwate Asahi TV",
+      "Yamagata Television System",
+      "Shizuoka Asahi TV",
+      "Asahi Broadcasting Nagano",
+      "Hokuriku Asahi Broadcasting",
+      "Ehime Asahi TV",
+      "Yamaguchi Asahi Broadcasting",
+      "Kumamoto Asahi Broadcasting",
+      "Ryu-Q Asahi Broadcasting"
+    ],
+    "genres": [
+      "Animação",
+      "Action & Adventure",
+      "Comédia"
+    ],
+    "providers": [
+      "Crunchyroll",
+      "Crunchyroll Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Ended",
+    "last_air_date": "2026-12-26",
+    "first_air_date": "2026-10-03",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "post-apocalyptic future",
+      "friendship",
+      "survival",
+      "coming of age",
+      "zombie",
+      "based on manga",
+      "survival horror",
+      "zombie apocalypse",
+      "journey",
+      "anime",
+      "father daughter relationship",
+      "isolated community",
+      "youth"
+    ]
+  },
+  {
     "tmdb_id": 280564,
     "popularity": 6.4084,
     "imdb_id": "tt38754770",
@@ -107303,6 +107890,43 @@
       "death in family",
       "taking responsibility",
       "gay theme"
+    ]
+  },
+  {
+    "tmdb_id": 321231,
+    "popularity": 6.3228,
+    "imdb_id": "tt54064636",
+    "original_title": "对家和我",
+    "title": "Meu Rival e Eu",
+    "romaji_title": null,
+    "rating": 8.2,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-10-30",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "O aclamado ator Gu Yiliang e a estrela em ascensão Wei Yanzi são vistos como grandes rivais pelos fãs. Mas, quando Wei Yanzi descobre por acaso uma comunidade de fãs que torce pelo casal, acaba ficando completamente obcecado pela ideia. O que ele não imagina é que o aparentemente indiferente Gu Yiliang já está apaixonado por ele. Acreditando que Wei Yanzi o odeia, Gu só pode acompanhá-lo de longe. Nesta divertida e apaixonante comédia romântica BL ambientada no mundo do entretenimento, em que rivais acabam se apaixonando, fica a pergunta: quem vai se apaixonar primeiro e quem terá coragem de se declarar?",
+    "poster": "https://image.tmdb.org/t/p/w500/iZT5wFOx4CSVNBkmQhXRTF7EIgj.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bYpPDEgcRC1qWI3i3BApU9HYIbx.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/gJ5DCYcTcwoX23NhTeV3b4H9BwR.png",
+    "studio": [
+      "GagaOOLala"
+    ],
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Ended",
+    "last_air_date": "2026-12-25",
+    "first_air_date": "2026-10-30",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "boys' love (bl)",
+      "based on web novel"
     ]
   },
   {
@@ -108988,6 +109612,42 @@
     ]
   },
   {
+    "tmdb_id": 346145,
+    "popularity": 6.1078,
+    "imdb_id": "tt37202166",
+    "original_title": "النصاب",
+    "title": "Perseguindo Sombras",
+    "romaji_title": null,
+    "rating": 6.0,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-12-18",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Movido pelo desejo de vingar o avô, Habib Mansour vive de golpes. Mas tudo muda quando ele conhece uma mulher que o faz encarar o preço de viver sempre em fuga.",
+    "poster": "https://image.tmdb.org/t/p/w500/2jGg93yyvWmqTrBpDnULJiHkVQQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/iIK7hbVk4QLsFIf2qGI7yHVdwCt.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 7,
+    "status": "Ended",
+    "last_air_date": "2026-12-18",
+    "first_air_date": "2026-12-18",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
+  },
+  {
     "tmdb_id": 314073,
     "popularity": 6.0994,
     "imdb_id": "tt40330547",
@@ -109932,6 +110592,48 @@
     "last_air_date": "2025-08-15",
     "first_air_date": "2007-03-22",
     "popularity_updated": "2027-01-01T16:52:41.740341"
+  },
+  {
+    "tmdb_id": 305520,
+    "popularity": 5.9506,
+    "imdb_id": "tt38935871",
+    "original_title": "Living the Dream",
+    "title": "Curtindo a Vida",
+    "romaji_title": null,
+    "rating": 7.4,
+    "classification": "12",
+    "year": 2026,
+    "premiered": "2026-12-18",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Em uma empresa de alimentação sustentável situada em Londres, dois amigos sem grana se metem em altas confusões para ter sucesso na carreira e encontrar o amor.",
+    "poster": "https://image.tmdb.org/t/p/w500/jNwICmrNVU0jaeOvKmMELcbYHle.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/xHlfPW0TdTXUCdxyWIKs7lCJZ0l.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Animação",
+      "Comédia"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-18",
+    "first_air_date": "2026-12-18",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "adult animation",
+      "sitcom",
+      "workplace comedy",
+      "hilarious"
+    ]
   },
   {
     "tmdb_id": 287115,
@@ -111458,6 +112160,47 @@
       "queer",
       "girls' love (gl)",
       "lesbian romance"
+    ]
+  },
+  {
+    "tmdb_id": 332649,
+    "popularity": 5.7198,
+    "imdb_id": "tt49276663",
+    "original_title": "真田十勇士 SHADOWS OF THE TEN NINJA",
+    "title": "Os Dez Bravos de Sanada",
+    "romaji_title": null,
+    "rating": 4.0,
+    "classification": "TV-MA",
+    "year": 2026,
+    "premiered": "2026-10-23",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Ieyasu Tokugawa declara guerra aos Toyotomi, e os Dez Bravos de Sanada se unem para enfrentar o governante do Japão em uma batalha decisiva.",
+    "poster": "https://image.tmdb.org/t/p/w500/qGyypl0Kkk7GkZPVUSrEOLEOo1B.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/uNk5pCHUNgxGoe4bJuMYjAAuKFf.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/o0QyHuZ6nw0GrEbdwOJ2t8gEyQ7.png",
+    "studio": [
+      "tv asahi"
+    ],
+    "genres": [
+      "Action & Adventure",
+      "War & Politics"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-04",
+    "first_air_date": "2026-10-23",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "ninja",
+      "feudal japan",
+      "action"
     ]
   },
   {
@@ -117517,6 +118260,50 @@
     ]
   },
   {
+    "tmdb_id": 330808,
+    "popularity": 4.9658,
+    "imdb_id": "tt43659288",
+    "original_title": "Más allá de la sociedad",
+    "title": "Além da Sociedade",
+    "romaji_title": null,
+    "rating": 8.0,
+    "classification": "14",
+    "year": 2026,
+    "premiered": "2026-12-18",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "O acidente aéreo nos Andes em 1972 foi só o começo. Neste documentário, sobreviventes e familiares das vítimas revelam a realidade da tragédia após o resgate.",
+    "poster": "https://image.tmdb.org/t/p/w500/bf6jWnQshdyvLaUNGXisy3bSB4Q.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/96clzkXNdugz3mkZ9qAZkW7dCMI.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Documentário"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 3,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-18",
+    "first_air_date": "2026-12-18",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 7,
+    "keywords": [
+      "1970s",
+      "based on true story",
+      "miniseries",
+      "andes mountains",
+      "companion piece",
+      "plane crash",
+      "cannibalism"
+    ]
+  },
+  {
     "tmdb_id": 313395,
     "popularity": 4.9597,
     "imdb_id": "tt41888569",
@@ -117602,6 +118389,59 @@
       "cooking competition",
       "chinese cuisine",
       "cooking battle"
+    ]
+  },
+  {
+    "tmdb_id": 311955,
+    "popularity": 4.9525,
+    "imdb_id": "tt48376831",
+    "original_title": "俺たちの箱根駅伝",
+    "title": "Nosso Hakone Ekiden",
+    "romaji_title": null,
+    "rating": 9.0,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-10-10",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Uma equipe universitária busca a volta à corrida Hakone Ekiden. Nos bastidores da TV, um produtor enfrenta a pressão e os desafios de transmitir a prova tradicional.",
+    "poster": "https://image.tmdb.org/t/p/w500/1cA5ysVK1C4W5KRtxxNkW2zTBqF.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/iWeUBHcVZANmKptWXAwm7BG2q5K.jpg",
+    "clearlogo": "",
+    "studio": [
+      "Nippon TV"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 10,
+    "status": "Ended",
+    "last_air_date": "2026-12-19",
+    "first_air_date": "2026-10-10",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "competition",
+      "based on novel or book",
+      "training",
+      "coach",
+      "university",
+      "track and field",
+      "athletics",
+      "tv crew",
+      "college sports",
+      "running",
+      "kanagawa, japan",
+      "tv station",
+      "sports team",
+      "hakone ekiden",
+      "ekiden",
+      "sports broadcasting"
     ]
   },
   {
@@ -119525,6 +120365,41 @@
       "child sexual abuse",
       "celebrities"
     ]
+  },
+  {
+    "tmdb_id": 344318,
+    "popularity": 4.7264,
+    "imdb_id": "tt51314202",
+    "original_title": "ハニートラップ",
+    "title": "A Cilada do Amor",
+    "romaji_title": null,
+    "rating": 7.6,
+    "classification": "16",
+    "year": 2026,
+    "premiered": "2026-12-01",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Entre amores verdadeiros, casos e armações, seis celebridades são vítimas de golpes românticos simultâneos que vão tomando rumos inesperados.",
+    "poster": "https://image.tmdb.org/t/p/w500/hGpEZxF1bWaOQZ1SxMg2vfs3stR.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/hNmCT52oHSmNbgKdX6gmpMGClMK.jpg",
+    "clearlogo": "",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Reality"
+    ],
+    "providers": [
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 5,
+    "status": "Returning Series",
+    "last_air_date": "2026-12-01",
+    "first_air_date": "2026-12-01",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
   },
   {
     "tmdb_id": 315312,
@@ -130477,6 +131352,41 @@
     ]
   },
   {
+    "tmdb_id": 338118,
+    "popularity": 3.2695,
+    "imdb_id": "tt52591424",
+    "original_title": "驯养守则",
+    "title": "Domado",
+    "romaji_title": null,
+    "rating": 6.0,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-10-25",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Assombrado por traumas da infância, Cheng Yu'an vive isolado do mundo até que, em uma noite chuvosa, acolhe Lin Qi e propõe um contrato de convivência na relação entre mestre e animal de estimação. Porém, a gentileza e a espontaneidade de Lin Qi desafiam constantemente as regras impostas, levando Cheng Yu'an a abrir exceções e até enfrentar a própria família por ele. Enquanto Lin Qi busca a verdade por trás da morte de seu pai, segredos enterrados de Cheng Yu'an começam a vir à tona. Entre feridas do passado, sentimentos inesperados e um jogo de sedução e controle, quem será o primeiro a se render ao amor?",
+    "poster": "https://image.tmdb.org/t/p/w500/e7eptJb9SuK1hvtaeewF5wx0a6W.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/bHaQV6bhuZEOkj1MvqZezxOQ61u.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/664NoKweutcbdK10A9pxLOCCsCk.png",
+    "studio": [
+      "GagaOOLala"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 12,
+    "status": "Ended",
+    "last_air_date": "2026-12-20",
+    "first_air_date": "2026-10-25",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "boys' love (bl)"
+    ]
+  },
+  {
     "tmdb_id": 230127,
     "popularity": 3.2685,
     "imdb_id": "tt34476674",
@@ -131327,6 +132237,42 @@
       "ecuador",
       "1980s",
       "3d animation"
+    ]
+  },
+  {
+    "tmdb_id": 332803,
+    "popularity": 3.1241,
+    "imdb_id": "tt46659268",
+    "original_title": "営業ですから",
+    "title": "It's Just Business",
+    "romaji_title": null,
+    "rating": 7.4,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-11-05",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Para realizar seu sonho de fazer sucesso entre as garotas, Ren, um universitário, decide aproveitar a popularidade dos conteúdos BL (Boys' Love) com demonstrações de afeto entre os protagonistas. Ele então se aproxima de Kazukiyo, um colega de classe bonito e bastante popular, e propõe que os dois finjam ser um casal em público. No entanto, Ren logo percebe que o carinho e a ternura demonstrados por Kazukiyo durante a encenação parecem cada vez mais verdadeiros. Diante das investidas ousadas e persistentes de Kazukiyo, Ren, que se considera heterossexual, sente seu coração disparar sem conseguir controlar. O que começou como uma estratégia calculada para ganhar popularidade na internet acaba se transformando, antes mesmo que ele perceba, em um romance verdadeiramente doce e sincero!",
+    "poster": "https://image.tmdb.org/t/p/w500/dtBstSRDmdNrYSJvO5ZAv1ydhOW.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gkAnLk48EuysWneNgU1SvxFG5Of.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/9wmYU46JPtHmi8SrlLei5mebDYe.png",
+    "studio": [
+      "BS Fuji"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Ended",
+    "last_air_date": "2026-12-24",
+    "first_air_date": "2026-11-05",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "based on manga",
+      "boys' love (bl)"
     ]
   },
   {
@@ -136802,6 +137748,43 @@
     ]
   },
   {
+    "tmdb_id": 315596,
+    "popularity": 2.294,
+    "imdb_id": "tt39370855",
+    "original_title": "Night Shift for Cuties",
+    "title": "As Fãs do Turno da Noite",
+    "romaji_title": null,
+    "rating": 5.8,
+    "classification": "12",
+    "year": 2026,
+    "premiered": "2026-06-04",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Duas amigas e superfãs de K-pop se transformam em rivais quando a chance de conhecer o grupo favorito delas coloca à prova o limite entre dedicação e obsessão.",
+    "poster": "https://image.tmdb.org/t/p/w500/kdbDbSO9jMUbdmlRKaRLZkbQjbN.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/pMNEHRCTomcQz6pGX2AFdp1xFSr.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/c5JEhw9oYzVh6sCpbwP8r7yo0ZP.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Comédia",
+      "Drama"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 8,
+    "status": "Ended",
+    "last_air_date": "2026-06-04",
+    "first_air_date": "2026-06-04",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
+  },
+  {
     "tmdb_id": 272091,
     "popularity": 2.2858,
     "imdb_id": "",
@@ -137225,6 +138208,46 @@
       "controversial",
       "talk show host",
       "craziness"
+    ]
+  },
+  {
+    "tmdb_id": 340053,
+    "popularity": 2.229,
+    "imdb_id": "tt50135019",
+    "original_title": "Get Huge: Looksmaxxing to Death",
+    "title": "Looksmaxxing: Até a Morte",
+    "romaji_title": null,
+    "rating": 7.4,
+    "classification": "",
+    "year": 2026,
+    "premiered": "2026-11-10",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Um retrato implacável da masculinidade na era dos influenciadores, onde biohacking extremo, performance online e uma série de mortes suspeitas convergem.",
+    "poster": "https://image.tmdb.org/t/p/w500/9qODvXSjoQmRKU9Xp24Oiucv9aZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ddJt3lGs2vMzvXY4Nb7xbvTfJ3Q.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/7eNUMvQELYVydcjwhxDavtUW1dK.png",
+    "studio": [
+      "Hulu"
+    ],
+    "genres": [
+      "Documentário"
+    ],
+    "providers": [
+      "Disney Plus"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 3,
+    "status": "Ended",
+    "last_air_date": "2026-11-10",
+    "first_air_date": "2026-11-10",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "miniseries",
+      "true crime",
+      "masculinity",
+      "manosphere"
     ]
   },
   {
@@ -144149,6 +145172,53 @@
     "keywords": []
   },
   {
+    "tmdb_id": 277544,
+    "popularity": 1.2589,
+    "imdb_id": "tt34683603",
+    "original_title": "Pour le meilleur et à l'aveugle",
+    "title": "Casamento às Cegas: França",
+    "romaji_title": null,
+    "rating": 7.2,
+    "classification": "",
+    "year": 2025,
+    "premiered": "2025-09-10",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Solteiros e solteiras franceses namoram e ficam noivos sem nunca se encontrar pessoalmente. Será que o amor é mesmo cego?",
+    "poster": "https://image.tmdb.org/t/p/w500/nn8NZQjlbqjl6vOmgMV0ZYci69p.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/7WuFGj6hNHsPGoyxPDpKzf6s4An.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/nI8Y2zth364gbspKPyyKSX0LuqC.png",
+    "studio": [
+      "Netflix"
+    ],
+    "genres": [
+      "Reality"
+    ],
+    "providers": [
+      "Netflix",
+      "Netflix Standard with Ads"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 10,
+    "status": "Returning Series",
+    "last_air_date": "2025-10-01",
+    "first_air_date": "2025-09-10",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "blind date",
+      "engagement",
+      "single",
+      "love",
+      "wedding",
+      "falling in love",
+      "dating show",
+      "social experiment",
+      "single ladies",
+      "single men"
+    ]
+  },
+  {
     "tmdb_id": 277789,
     "popularity": 1.2575,
     "imdb_id": "tt34682275",
@@ -146200,6 +147270,47 @@
     "vote_count": 0
   },
   {
+    "tmdb_id": 304115,
+    "popularity": 0.9007,
+    "imdb_id": "tt38783285",
+    "original_title": "The Rocky Mountain Mortician Murder",
+    "title": "O Assassinato nas Montanhas Rochosas",
+    "romaji_title": null,
+    "rating": 6.2,
+    "classification": "TV-14",
+    "year": 2025,
+    "premiered": "2025-11-26",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Explora o assassinato de Byron Griffy, um respeitado agente funerário, que foi encontrado morto em seu rancho remoto, em estilo de execução.",
+    "poster": "https://image.tmdb.org/t/p/w500/g1dZNdalAztE0iJ9P9sGE13l2C0.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/epYjlSFfGib2WxRBueX9lRCxbyv.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/iY4Rx569HIdhDcwUlzMG8Jg4Wra.png",
+    "studio": [
+      "Investigation Discovery"
+    ],
+    "genres": [
+      "Documentário",
+      "Crime"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 3,
+    "status": "Ended",
+    "last_air_date": "2025-11-26",
+    "first_air_date": "2025-11-26",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "hitman",
+      "con artist",
+      "execution",
+      "true crime",
+      "mortician",
+      "small town secrets"
+    ]
+  },
+  {
     "tmdb_id": 286287,
     "popularity": 0.8972,
     "imdb_id": "tt37432439",
@@ -147104,6 +148215,41 @@
     "keywords": []
   },
   {
+    "tmdb_id": 333504,
+    "popularity": 0.7413,
+    "imdb_id": "tt39287518",
+    "original_title": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
+    "title": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
+    "romaji_title": null,
+    "rating": 8.0,
+    "classification": "",
+    "year": 2025,
+    "premiered": "2025-12-31",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Anos após concluir o ensino médio, Kaguya Shinomiya encontra seu antigo álbum de fotos e relembra a época em que fazia parte do conselho estudantil da Academia Shuuchiin. Naquele tempo, Kaguya tinha acabado de começar a namorar o presidente, Miyuki Shirogane, e os dois estavam perdidamente apaixonados. A cada lembrança doce e divertida do passado, Kaguya é tomada por uma sensação de pura felicidade.",
+    "poster": "https://image.tmdb.org/t/p/w500/x58KYcjqII43xiULGqwu4pZ74mc.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/ewktlyVxo8ywqPMciHnEsXdFIMn.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/sD5Izd7amwWvhwkhwVDZOjyfmtR.png",
+    "studio": [
+      "Aniplex"
+    ],
+    "genres": [
+      "Comédia",
+      "Animação",
+      "Drama"
+    ],
+    "providers": [],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 2,
+    "status": "Ended",
+    "last_air_date": "2025-12-31",
+    "first_air_date": "2025-12-31",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
+  },
+  {
     "tmdb_id": 230209,
     "popularity": 0.726,
     "imdb_id": "tt29472571",
@@ -147485,6 +148631,44 @@
     "keywords": []
   },
   {
+    "tmdb_id": 312508,
+    "popularity": 0.6145,
+    "imdb_id": "tt39847051",
+    "original_title": "Girl on the Run: The Hunt for America's Most Wanted Woman",
+    "title": "Foragida: A Busca pela Mulher Mais Procurada dos Estados Unidos",
+    "romaji_title": null,
+    "rating": 5.8,
+    "classification": "TV-PG",
+    "year": 2026,
+    "premiered": "2026-02-19",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Apelidade de \"a Charles Manson feminina\", Sarah Pender foge da prisão e dá início a uma caçada nacional.",
+    "poster": "https://image.tmdb.org/t/p/w500/qP1X4p272W9gEwfdSk78EAOLiTl.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/zV00kohL8bwN4s23GHIK6gOjrOU.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/gwziyyaGwvpAGrvis51UMW6y0kS.png",
+    "studio": [
+      "Hulu"
+    ],
+    "genres": [
+      "Documentário"
+    ],
+    "providers": [
+      "Disney Plus"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 3,
+    "status": "Ended",
+    "last_air_date": "2026-02-19",
+    "first_air_date": "2026-02-19",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": [
+      "miniseries",
+      "true crime"
+    ]
+  },
+  {
     "tmdb_id": 27240,
     "popularity": 0.6115,
     "imdb_id": "tt1392068",
@@ -147720,6 +148904,44 @@
     "keywords": [
       "miniseries"
     ]
+  },
+  {
+    "tmdb_id": 290260,
+    "popularity": 0.4571,
+    "imdb_id": "tt36926665",
+    "original_title": "The Bakersfield 3: A Tale of Murder and Motherhood",
+    "title": "Tragédia de Bakersfield: Em Busca da Verdade",
+    "romaji_title": null,
+    "rating": 5.2,
+    "classification": "14",
+    "year": 2025,
+    "premiered": "2025-05-11",
+    "date_added": "2027-01-01T20:50",
+    "synopsis": "Uma série de crimes horríveis une três mães na tentativa de descobrir o que aconteceu com seus filhos. Elas logo descobrem verdades perturbadoras sobre os rapazes e a cidade, o que coloca à prova sua amizade.",
+    "poster": "https://image.tmdb.org/t/p/w500/kYR88lhbfZPyCHsthp07P0tu5d.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/m3Sd1sib4WOCx8ARCA3wmgTGipH.jpg",
+    "clearlogo": "https://image.tmdb.org/t/p/original/z9AyaQbv3mj4F6ZRtI3kgxWkAow.png",
+    "studio": [
+      "Investigation Discovery"
+    ],
+    "genres": [
+      "Mistério",
+      "Crime",
+      "Documentário"
+    ],
+    "providers": [
+      "HBO Max",
+      "HBO Max Amazon Channel"
+    ],
+    "type": "tvshow",
+    "season_count": 1,
+    "episodes_count": 3,
+    "status": "Ended",
+    "last_air_date": "2025-05-11",
+    "first_air_date": "2025-05-11",
+    "popularity_updated": "2027-01-01T20:50:21.748089",
+    "vote_count": 5,
+    "keywords": []
   },
   {
     "tmdb_id": 298867,

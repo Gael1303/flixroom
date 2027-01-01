@@ -92,6 +92,43 @@
         "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=uJqaGLmZpGo"
     },
     {
+        "tmdb_id": 1620334,
+        "title": "Dando o Troco",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Zemsta",
+        "imdb_id": "tt39384188",
+        "year": 2026,
+        "genres": [
+            "Comédia",
+            "Thriller",
+            "Crime"
+        ],
+        "rating": 5.952,
+        "vote_count": 21,
+        "runtime": 97,
+        "premiered": "2026-12-23",
+        "poster": "https://image.tmdb.org/t/p/w500/7RnXB04o8NfDJZ2ShyWuncGIpvQ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/sk69Ks7oze0Gd1A44K6SvrLFUeM.png",
+        "synopsis": "Uma esposa forma uma aliança com a ex-amante do marido, transformando a vingança de ambas em uma jornada caótica e comovente rumo à amizade e à autoaceitação.",
+        "popularity": 293.3868,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix"
+        ],
+        "original_language": "pl",
+        "status": "Released",
+        "collection": null,
+        "certification": "12",
+        "keywords": [
+            "revenge"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
+    },
+    {
         "tmdb_id": 1300968,
         "title": "Jogos Vorazes: Amanhecer na Colheita",
         "date_added": "2026-12-24T07:31",
@@ -2987,6 +3024,46 @@
         ],
         "popularity_updated": "2027-01-01T16:49:56.788998",
         "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=OFaJzL83y0Q"
+    },
+    {
+        "tmdb_id": 1579433,
+        "title": "Missão Cruzada 2",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "크로스 2",
+        "imdb_id": "tt38958590",
+        "year": 2026,
+        "genres": [
+            "Ação",
+            "Comédia"
+        ],
+        "rating": 6.926,
+        "vote_count": 27,
+        "runtime": 113,
+        "premiered": "2026-12-25",
+        "poster": "https://image.tmdb.org/t/p/w500/kT3ntrq5aQib0T8MxSLAgvEHimA.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/rXaK8jZ3yFkLHEMyljFELdHSfO4.png",
+        "synopsis": "Bem quando a vida volta ao normal, um ex-agente que virou dono de casa e sua esposa detetive recebem uma missão secreta: recuperar um tesouro perdido da dinastia Joseon.",
+        "popularity": 49.6245,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+        ],
+        "original_language": "ko",
+        "status": "Released",
+        "collection": "Missão Cruzada: Coleção",
+        "certification": "16",
+        "keywords": [
+            "treasure",
+            "sequel",
+            "special agent"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=aDrr_NnPoAY"
     },
     {
         "tmdb_id": 1083381,
@@ -7320,6 +7397,57 @@
             "brother sister relationship",
             "taisho period"
         ]
+    },
+    {
+        "tmdb_id": 1372443,
+        "title": "A Vida Por Um Sonho",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Mr. Irrelevant",
+        "imdb_id": "tt30093348",
+        "year": 2026,
+        "genres": [
+            "Drama"
+        ],
+        "rating": 7.917,
+        "vote_count": 12,
+        "runtime": 125,
+        "premiered": "2026-12-24",
+        "poster": "https://image.tmdb.org/t/p/w500/7zqRyrih4esbQjFXdpxfHr64Wcc.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/bN33Z6PIyEMgKLqbaXWH91rlwT9.png",
+        "synopsis": "A emocionante história do impacto inspirador e duradouro que John Tuggle deixou em sua equipe e em seus companheiros após ser escolhido pelo New York Giants.",
+        "popularity": 30.9807,
+        "revenue": 9500000,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "PG-13",
+        "keywords": [
+            "underdog",
+            "new york city",
+            "american football",
+            "american football coach",
+            "based on true story",
+            "boot camp",
+            "cancer",
+            "nfl (national football league)",
+            "1980s",
+            "chemotherapy",
+            "draft day",
+            "terminal cancer",
+            "sports drama",
+            "sympathetic",
+            "tragic",
+            "biographical drama",
+            "biopic",
+            "new york giants (football)"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=JekP9UleNaQ"
     },
     {
         "tmdb_id": 389,
@@ -13670,6 +13798,64 @@
             "war orphan",
             "tokusatsu"
         ]
+    },
+    {
+        "tmdb_id": 1492198,
+        "title": "Artificial",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Artificial",
+        "imdb_id": "tt37171180",
+        "year": 2026,
+        "genres": [
+            "Drama",
+            "Comédia"
+        ],
+        "rating": 7.3,
+        "vote_count": 6,
+        "runtime": 140,
+        "premiered": "2026-12-25",
+        "poster": "https://image.tmdb.org/t/p/w500/4QmPINfCQiUKnpi2ZJrpQGmMVY4.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/gbsjtJkTCyID3jCeMewAOPy2xqp.png",
+        "synopsis": "Em novembro de 2023, em meio ao auge do boom global da inteligência artificial, o cofundador da OpenAI, Ilya Sutskever, uniu forças com o conselho administrativo da empresa para tomar uma das decisões mais marcantes que transformaram drasticamente a empresa como a conhecemos hoje: a demissão do atual CEO, Sam Altman. Essa decisão controversa provocaria uma enorme reação negativa, resultando, por fim, no retorno de Altman cinco dias depois.",
+        "popularity": 22.8368,
+        "revenue": 453502,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "12",
+        "keywords": [
+            "artificial intelligence (a.i.)",
+            "san francisco, california",
+            "toronto, canada",
+            "silicon valley",
+            "based on true story",
+            "business ethics",
+            "betrayal",
+            "ceo",
+            "aftercreditsstinger",
+            "bay area",
+            "oligarchy",
+            "anxious",
+            "2000s",
+            "2010s",
+            "comedy thriller",
+            "chat gpt",
+            "unlikeable protagonist",
+            "based on real person",
+            "2020s",
+            "biographical drama",
+            "drama comedy",
+            "biographical comedy",
+            "tech bro",
+            "biopic"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=kHU6xA3l_Fw"
     },
     {
         "tmdb_id": 385687,
@@ -29206,6 +29392,45 @@
         ]
     },
     {
+        "tmdb_id": 1313587,
+        "title": "GROTESQQQUE",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "GROTESQQQUE -グロテスク-",
+        "imdb_id": "tt35233952",
+        "year": 2026,
+        "genres": [
+            "Animação",
+            "Ficção científica",
+            "Ação",
+            "Drama"
+        ],
+        "rating": 7.5,
+        "vote_count": 11,
+        "runtime": 104,
+        "premiered": "2026-11-06",
+        "poster": "https://image.tmdb.org/t/p/w500/tLiCExCaevA5t2mXwsW6qUfimVE.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/U7fU0Q0drwnBPzQwFHnQ8E0X0B.jpg",
+        "clearlogo": "",
+        "synopsis": "Uma garota que mata aula se envolve em uma batalha mortal só de garotas e se alia a uma aliada misteriosa e poderosa para desvendar segredos sombrios.",
+        "popularity": 15.5296,
+        "revenue": 297686,
+        "trending": false,
+        "providers": [],
+        "original_language": "ja",
+        "status": "Released",
+        "collection": null,
+        "certification": "NR",
+        "keywords": [
+            "anthology",
+            "anime",
+            "compassionate"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=8jOO9ONJr3M"
+    },
+    {
         "tmdb_id": 150689,
         "popularity": 15.5287,
         "title": "Cinderela",
@@ -33118,6 +33343,53 @@
             "1980s",
             "parallel universe"
         ]
+    },
+    {
+        "tmdb_id": 1600653,
+        "title": "12 Encontros Antes do Natal",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "The 12 Dates of Christmas",
+        "imdb_id": "tt39219651",
+        "year": 2026,
+        "genres": [
+            "Comédia",
+            "Romance"
+        ],
+        "rating": 5.15,
+        "vote_count": 20,
+        "runtime": 96,
+        "premiered": "2026-12-31",
+        "poster": "https://image.tmdb.org/t/p/w500/ptNrncObjTFOQBBsfh5u6uXW8bV.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/p2Z9UWfIUEDFoqf2CAC7CmoysJP.png",
+        "synopsis": "Christina dedicou toda a sua energia à sua carreira, em detrimento da sua vida amorosa. Ela vai a 12 encontros nas 12 semanas que antecedem o Natal, na esperança de encontrar o homem ideal.",
+        "popularity": 14.3004,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Claro tv+",
+            "Paramount+ Amazon Channel"
+        ],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "14",
+        "keywords": [
+            "small town",
+            "dating",
+            "shop owner",
+            "christmas",
+            "mr. right",
+            "cliché",
+            "mocking",
+            "dates",
+            "looking for love",
+            "thirties"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=AGFqDK6CT0U"
     },
     {
         "tmdb_id": 661374,
@@ -42185,6 +42457,45 @@
             "exhilarated",
             "ridiculous"
         ]
+    },
+    {
+        "tmdb_id": 1704200,
+        "title": "Hail Mary",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "ഹെയ്ൽ മേരി",
+        "imdb_id": "tt44090225",
+        "year": 2026,
+        "genres": [
+            "Thriller",
+            "Crime",
+            "Mistério",
+            "Ação"
+        ],
+        "rating": 7.5,
+        "vote_count": 11,
+        "runtime": 149,
+        "premiered": "2026-11-26",
+        "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/9jJzAwpREluY5fsxyy8JhxS4IOe.png",
+        "synopsis": "O recomeço de um motorista de ônibus é interrompido depois que um incidente do passado volta para atormentá-lo e ele precisa lutar para retomar o controle de sua vida.",
+        "popularity": 12.7898,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix"
+        ],
+        "original_language": "ml",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "万福玛利亚",
+            "hail mary"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 56292,
@@ -52877,6 +53188,57 @@
         ]
     },
     {
+        "tmdb_id": 1599181,
+        "title": "Cronovisor",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Chronovisor",
+        "imdb_id": "tt39196981",
+        "year": 2026,
+        "genres": [
+            "Ficção científica",
+            "Mistério"
+        ],
+        "rating": 7.125,
+        "vote_count": 8,
+        "runtime": 99,
+        "premiered": "2026-09-04",
+        "poster": "https://image.tmdb.org/t/p/w500/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/nglHC0njEu23TC6W4LwlKpYLV34.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/c0clFWAvZUHJhOFTuB8ZhD5hZJq.png",
+        "synopsis": "Um filme noir acadêmico e de mistério na tradição de Jorge Luis Borges e Umberto Eco. A vida da erudita filósofa Béatrice Courte se entrelaça com a história (supostamente) real do \"cronovisor,\" um dispositivo construído na Itália na década de 1950 capaz de fotografar o passado. Uma bricolagem documental de livros, fitas cassete, jornais, revistas e VHS compõe o centro de gravidade do filme. Ao seu redor orbita a trama fictícia de Béatrice, cujas investigações acadêmicas, até então respeitáveis, começam a flertar com as ciências ocultas à medida que o enigmático \"cronovisor\" passa a dominar todos os seus pensamentos.",
+        "popularity": 10.8643,
+        "revenue": 138955,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "new york city",
+            "research",
+            "library",
+            "obsession",
+            "time travel",
+            "time machine",
+            "reading",
+            "taunting",
+            "academia",
+            "unassuming",
+            "books",
+            "pseudo-documentary",
+            "captivating",
+            "direct",
+            "understated",
+            "suspenseful",
+            "archives"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=9fEpUHdhUwM"
+    },
+    {
         "tmdb_id": 1662432,
         "title": "À Procura de Harry: A Arte por Trás da Magia",
         "date_added": "2026-04-17T14:07",
@@ -57182,6 +57544,45 @@
             "depressing",
             "disheartening"
         ]
+    },
+    {
+        "tmdb_id": 1766439,
+        "title": "Meu Encontro com Golfinhos",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Dolphins: My Close Encounters",
+        "imdb_id": "tt52718868",
+        "year": 2026,
+        "genres": [
+            "Documentário"
+        ],
+        "rating": 7.917,
+        "vote_count": 6,
+        "runtime": 80,
+        "premiered": "2026-09-28",
+        "poster": "https://image.tmdb.org/t/p/w500/nX9rBOG4DcxNh3UBBd23Jvjiozb.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mabNZHT3jq897UDiqMTQLMuXPYS.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/u1IjLbQjJVFbEqjxDMQcn7R2iTm.png",
+        "synopsis": "A bióloga marinha suíça Angela Ziltener mergulha com golfinhos selvagens no Mar Vermelho há mais de 15 anos. O que começou como um estudo científico transformou-se numa jornada profundamente pessoal. À medida que se via cada vez mais imersa no mundo dos golfinhos, Angela deparou-se com uma pergunta mais profunda: quem estava, na verdade, observando quem?",
+        "popularity": 10.304,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+        ],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "10",
+        "keywords": [
+            "red sea",
+            "ocean",
+            "dolphin"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=xBtNEDsRp_U"
     },
     {
         "tmdb_id": 4982,
@@ -74488,6 +74889,55 @@
         ]
     },
     {
+        "tmdb_id": 1125822,
+        "title": "Amor Fora do Mapa",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Eternal Return",
+        "imdb_id": "tt27725750",
+        "year": 2026,
+        "genres": [
+            "Romance",
+            "Fantasia"
+        ],
+        "rating": 8.1,
+        "vote_count": 6,
+        "runtime": 115,
+        "premiered": "2026-12-04",
+        "poster": "https://image.tmdb.org/t/p/w500/yrsfJekfTqxUP9ibxh87BrmaTVg.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1v5YyPDfLpAhcyaU7pWsOcM2MGY.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/wKcMo9bHpRpX2TmkkqNOZOhvp76.png",
+        "synopsis": "Siga Cass. Ela atingiu um ponto pessoal de invulnerabilidade emocional, até conhecer Virgil. Junto com seu parceiro Malcolm, eles tentarão viajar no tempo para despertar o amor em Cass.",
+        "popularity": 8.6066,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "map",
+            "time travel",
+            "time",
+            "romance",
+            "love",
+            "harp",
+            "cartographer",
+            "past love",
+            "music",
+            "magical",
+            "adventure",
+            "whimsical",
+            "magical realism",
+            "second chances",
+            "london"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=w9whSiEJCFs"
+    },
+    {
         "tmdb_id": 274855,
         "popularity": 8.6023,
         "title": "Tempestade: Planeta em Fúria",
@@ -88257,6 +88707,45 @@
             "duringcreditsstinger",
             "vision of the future"
         ]
+    },
+    {
+        "tmdb_id": 1487852,
+        "title": "Marcha das Onças",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Marcha das Onças",
+        "imdb_id": "tt37042061",
+        "year": 2026,
+        "genres": [
+            "Documentário"
+        ],
+        "rating": 8.1,
+        "vote_count": 8,
+        "runtime": 75,
+        "premiered": "2026-10-16",
+        "poster": "https://image.tmdb.org/t/p/w500/AhokH62aK8wJ8ZUIVbUVgzxEjxr.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6KASJGfs5bKPHbMeDHUWIQ2HQTB.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/loHIIpShpaKPbJH487zHrdLQnfc.png",
+        "synopsis": "No Pantanal, a onça-pintada Patrícia precisa proteger sua família de ameaças naturais e humanas que colocam seu lar em risco neste documentário sobre a vida selvagem.",
+        "popularity": 7.2873,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+        ],
+        "original_language": "pt",
+        "status": "Released",
+        "collection": null,
+        "certification": "12",
+        "keywords": [
+            "nature",
+            "nature documentary",
+            "pantanal",
+            "jaguar"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 63311,
@@ -108426,6 +108915,47 @@
         ]
     },
     {
+        "tmdb_id": 1370191,
+        "title": "Tender Loving Care",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Tender Loving Care",
+        "imdb_id": "tt35638092",
+        "year": 2026,
+        "genres": [
+            "Drama",
+            "Comédia"
+        ],
+        "rating": 7.286,
+        "vote_count": 7,
+        "runtime": 107,
+        "premiered": "2026-12-11",
+        "poster": "https://image.tmdb.org/t/p/w500/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/wL7ptFF8WjXFJ2rnUYkxLT903xu.png",
+        "synopsis": "Após o fim de um relacionamento, Amy, assistente social dedicada à proteção de crianças, volta a morar com Rosie, sua melhor amiga e também assistente social. As duas passam os dias amparando pessoas que o Estado já não consegue proteger, ao mesmo tempo que enfrentam suas próprias fragilidades. A preocupação dos pais idosos de Amy com a felicidade da filha ganha novo sentido quando eles se veem diante de uma crise. Com humor e ternura, Mike Leigh retrata os laços que nos sustentam quando cuidar e aceitar cuidado se tornam igualmente difíceis.",
+        "popularity": 5.891,
+        "revenue": 59225,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "R",
+        "keywords": [
+            "london, england",
+            "husband wife relationship",
+            "social worker",
+            "dementia",
+            "female friendship",
+            "father daughter relationship",
+            "mother daughter relationship"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=t-yPlxz2i3Y"
+    },
+    {
         "tmdb_id": 7214,
         "popularity": 5.8868,
         "title": "Coach Carter: Treino para a Vida",
@@ -123817,6 +124347,39 @@
             "record store",
             "romantic dramedy"
         ]
+    },
+    {
+        "tmdb_id": 1749825,
+        "title": "Ebenezer e os Fantasmas do Natal",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Ebenezer Scrooge: A Christmas Carol Horror",
+        "imdb_id": "tt44071505",
+        "year": 2026,
+        "genres": [
+            "Terror"
+        ],
+        "rating": 5.6,
+        "vote_count": 5,
+        "runtime": 85,
+        "premiered": "2026-10-30",
+        "poster": "https://image.tmdb.org/t/p/w500/fpyhKX53VqrnuGXyoIqdXYtSdxF.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/qRgZvZ1auGg2pWaQdMQtSu0vdik.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/ss0PO26RMhd3TKOZt8xiqxEwSUa.png",
+        "synopsis": "Uma versão de terror do conto clássico. Quando o cruel empresário Ebenezer Scrooge é visitado por fantasmas na véspera de Natal, ele terá que decidir se dá ouvidos ao aviso deles para mudar para melhor ou se permanece insensível e impiedoso.",
+        "popularity": 4.9587,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "mockbuster"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 227306,
@@ -143254,6 +143817,37 @@
         "popularity_updated": "2027-01-01T16:50:02.283468"
     },
     {
+        "tmdb_id": 1260263,
+        "title": "Os Farofeiros 3",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Os Farofeiros 3",
+        "imdb_id": "tt31917730",
+        "year": 2026,
+        "genres": [
+            "Comédia"
+        ],
+        "rating": 8.6,
+        "vote_count": 5,
+        "runtime": 102,
+        "premiered": "2026-11-05",
+        "poster": "https://image.tmdb.org/t/p/w500/8VINm6QWFqh2GgNQxIb9scxxe9w.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1FwuEcVE9xDlljPncsOHBAIE12m.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/5saIhH0xRn8iAhj5kUPC6eZ6TNI.png",
+        "synopsis": "Rocha decide bancar o casamento da filha em uma ilha e convida seus fiéis parceiros de trabalho Alexandre, Lima e Diguinho, acompanhados de suas famílias, para a celebração, com tudo pago. O cenário parecia perfeito para uma viagem inesquecível, mas a paz dura pouco e logo dá lugar a uma sucessão de surpresas e perrengues",
+        "popularity": 3.88,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "pt",
+        "status": "Released",
+        "collection": "Os Farofeiros: Coleção",
+        "certification": "12",
+        "keywords": [],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
+    },
+    {
         "tmdb_id": 614409,
         "popularity": 3.8798,
         "title": "Para Todos os Garotos: Agora e Para Sempre",
@@ -147949,6 +148543,42 @@
             "true",
             "reconstruction"
         ]
+    },
+    {
+        "tmdb_id": 1489932,
+        "title": "Always Lalisa",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Always Lalisa",
+        "imdb_id": "tt37108970",
+        "year": 2026,
+        "genres": [
+            "Documentário",
+            "Música"
+        ],
+        "rating": 6.8,
+        "vote_count": 5,
+        "runtime": 100,
+        "premiered": "2026-10-12",
+        "poster": "https://image.tmdb.org/t/p/w500/cfHDWOrGgQsJ0ptaLwG0uRavyA0.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6c3AriAGhd6hucPaP9yG5aseXFM.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/rbA89HxzfEJh1PMbBmn4PimNqtj.png",
+        "synopsis": "Documentário que acompanha a superestrela global LISA durante um ano transformador longe do BLACKPINK, o fenômeno do K-pop que a tornou uma das artistas mais reconhecidas do mundo. A obra registra um período de riscos, reinvenção e autodescoberta, enquanto LISA começa a definir o próximo capítulo de sua carreira.",
+        "popularity": 3.6779,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "12",
+        "keywords": [
+            "k-pop",
+            "music documentary"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=s6NUEu1x64I"
     },
     {
         "tmdb_id": 6715,
@@ -160741,6 +161371,55 @@
         ]
     },
     {
+        "tmdb_id": 1419806,
+        "title": "Virtuosas",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Virtuosas",
+        "imdb_id": "tt33481268",
+        "year": 2026,
+        "genres": [
+            "Terror",
+            "Comédia",
+            "Mistério"
+        ],
+        "rating": 7.0,
+        "vote_count": 7,
+        "runtime": 86,
+        "premiered": "2026-09-24",
+        "poster": "https://image.tmdb.org/t/p/w500/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/vakqHdpVAIEF6PVAjmJEHkRhFPQ.png",
+        "synopsis": "Um retiro seleto para mulheres cristãs, escolhidas por meio de um sorteio, em busca de sua melhor versão, se transforma em uma jornada absurda e perigosa.",
+        "popularity": 3.0826,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+        ],
+        "original_language": "pt",
+        "status": "Released",
+        "collection": null,
+        "certification": "16",
+        "keywords": [
+            "witch",
+            "scissors",
+            "mysterious",
+            "spiritual retreat",
+            "women and society",
+            "photoshoot",
+            "indie horror",
+            "feminist horror",
+            "brazilian horror",
+            "christian horror",
+            "tradwife"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=jjFiOwHfjHU"
+    },
+    {
         "tmdb_id": 9615,
         "popularity": 3.0815,
         "title": "Velozes e Furiosos: Desafio em Tóquio",
@@ -168104,6 +168783,40 @@
         ]
     },
     {
+        "tmdb_id": 1760714,
+        "title": "Os Crentes",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Os Crentes",
+        "imdb_id": "tt51547785",
+        "year": 2026,
+        "genres": [
+            "Comédia"
+        ],
+        "rating": 8.6,
+        "vote_count": 5,
+        "runtime": 65,
+        "premiered": "2026-12-16",
+        "poster": "https://image.tmdb.org/t/p/w500/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/lDf8Yjh7sBlNdztlfYnZ48MTORO.png",
+        "synopsis": "Nesta comédia que mistura stand-up e ficção, um jovem casal abre sua casa para uma célula religiosa que vira uma baita confusão.",
+        "popularity": 2.771,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Netflix",
+            "Netflix Standard with Ads"
+        ],
+        "original_language": "pt",
+        "status": "Released",
+        "collection": null,
+        "certification": "10",
+        "keywords": [],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
+    },
+    {
         "tmdb_id": 1079244,
         "popularity": 2.7709,
         "title": "A Redençao – A Historia Real de Bonhoeffer",
@@ -169593,6 +170306,45 @@
         ],
         "popularity_updated": "2027-01-01T16:49:52.008168",
         "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=RvkFXSwqoyE"
+    },
+    {
+        "tmdb_id": 1773353,
+        "title": "A Season of Promises",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "A Season of Promises",
+        "imdb_id": "tt46075510",
+        "year": 2026,
+        "genres": [
+            "Romance",
+            "Cinema TV",
+            "Comédia",
+            "Drama"
+        ],
+        "rating": 6.5,
+        "vote_count": 5,
+        "runtime": 84,
+        "premiered": "2026-11-08",
+        "poster": "https://image.tmdb.org/t/p/w500/yiazMVDZ5Y5OTC1ouO6bbSRhNLn.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/f3AvCv0AioQmDVWynZfVT3Sc2Ln.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/4D2t38tpSxgounxRLcJGmqGcqMe.png",
+        "synopsis": "Embora uma desavença ocorrida anos atrás, após o falecimento da mãe, tenha afastado as irmãs, Heidi e Sophie compartilham um profundo amor pelo pai, Ed. Enquanto trabalham juntas para preparar Ed para o mundo dos encontros, na esperança de que ele encontre alguém especial a tempo do Natal, cada uma delas embarca em sua própria jornada, que lhes traz alegria, amor e paz inesperados neste Natal.",
+        "popularity": 2.7005,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "HBO Max",
+            "HBO Max Amazon Channel"
+        ],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "christmas"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 1645164,
@@ -173845,6 +174597,47 @@
             "faux documentary"
         ],
         "popularity_updated": "2027-01-01T16:51:23.907661"
+    },
+    {
+        "tmdb_id": 1459612,
+        "title": "Mavka. True Myth",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Мавка. Справжній міф",
+        "imdb_id": "tt36957240",
+        "year": 2026,
+        "genres": [
+            "Romance",
+            "Fantasia",
+            "Drama",
+            "Terror"
+        ],
+        "rating": 6.8,
+        "vote_count": 5,
+        "runtime": 90,
+        "premiered": "2026-03-01",
+        "poster": "https://image.tmdb.org/t/p/w500/3fCkTGO8g6d5HQvOx0CKhvRDROe.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/hGt7pmXgTat53Pf8hzmm5nsUPnH.jpg",
+        "clearlogo": "",
+        "synopsis": "A Mavka, uma ninfa mística e perigosa da floresta, se apaixona pelo biólogo Lukyan em vez de destruí-lo no misterioso lago da floresta, onde sereias e outras ninfas aguardam as almas dos homens. E elas estão dispostas a tudo para manter a Mavka no lado sombrio.",
+        "popularity": 2.5232,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "uk",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "folklore",
+            "mavka",
+            "ukrainian folklore",
+            "mythical",
+            "fantasy",
+            "whimsical"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 1113583,
@@ -188787,6 +189580,45 @@
         ]
     },
     {
+        "tmdb_id": 1748841,
+        "title": "Dark Hollow",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Dark Hollow",
+        "imdb_id": "tt37593831",
+        "year": 2026,
+        "genres": [
+            "Terror",
+            "Ação",
+            "Ficção científica"
+        ],
+        "rating": 4.1,
+        "vote_count": 5,
+        "runtime": 95,
+        "premiered": "2026-09-04",
+        "poster": "https://image.tmdb.org/t/p/w500/fMbhJKv5bvVnh9HUwm1mTKmZdeZ.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/a9s0CV2Wt62nTmNJp73TT8FIxIn.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/q15NwdzQcstJgzDv1HrxF7zvrwF.png",
+        "synopsis": "Quando um monstro assustador emerge das profundezas de uma mina de carvão dos Apalaches, uma jovem mãe deve caçar a criatura para proteger sua casa e salvar sua família.",
+        "popularity": 1.9833,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "monster",
+            "west virginia",
+            "appalachian",
+            "coal mines"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=m2pwAGOnDfQ"
+    },
+    {
         "tmdb_id": 624779,
         "title": "Veteranos de Guerra",
         "date_added": "2026-03-26T09:52",
@@ -189816,6 +190648,40 @@
             "occupied france (1940-44)",
             "brother brother relationship"
         ]
+    },
+    {
+        "tmdb_id": 1554240,
+        "title": "O Troféu de Caça",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Трофей",
+        "imdb_id": "tt38693160",
+        "year": 2025,
+        "genres": [
+            "Thriller"
+        ],
+        "rating": 4.6,
+        "vote_count": 5,
+        "runtime": 83,
+        "premiered": "2025-10-16",
+        "poster": "https://image.tmdb.org/t/p/w500/dTcyoyo3m1tGnOWbMDHRGcWrL3D.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/yo3F2D1pc7VqPHaErX6VcPw3nmf.jpg",
+        "clearlogo": "",
+        "synopsis": "Lina e seu namorado Maks viajam para uma isolada cabana de caça na Carélia russa. A paz é quebrada com a chegada do agressivo irmão de Maks e de um caçador local. Após ser atacada pelo cunhado, Lina descobre que seu namorado apoia os agressores. Para evitar denúncias, o clã familiar decide abrir a temporada de caça em plena floresta contra a jovem, iniciando um jogo mortal por sobrevivência.",
+        "popularity": 1.947,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Apple TV Store",
+            "Amazon Video"
+        ],
+        "original_language": "ru",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
     },
     {
         "tmdb_id": 1383557,
@@ -194857,6 +195723,51 @@
             "derisive",
             "farcical"
         ]
+    },
+    {
+        "tmdb_id": 1127282,
+        "title": "Prima Facie",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Prima Facie",
+        "imdb_id": "tt27759858",
+        "year": 2026,
+        "genres": [
+            "Drama"
+        ],
+        "rating": 6.167,
+        "vote_count": 6,
+        "runtime": 106,
+        "premiered": "2026-11-13",
+        "poster": "https://image.tmdb.org/t/p/w500/6xZqs32msURS8kvwZnHVGv09udj.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6sVeW01ISakmuIFVCSZyVmLiVjH.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/nGJLHSMrNF2V0coyZVFV6BP1gPG.png",
+        "synopsis": "Uma advogada ambiciosa, que defende principalmente acusados de crimes sexuais, inesperadamente se torna a denunciante em um caso de agressão sexual. Forçada a ir ao banco das testemunhas, ela deve enfrentar o mesmo sistema jurídico em que confiava, confrontando as duras realidades da justiça e do poder pelo outro lado.",
+        "popularity": 1.776,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "rape",
+            "double moral standard",
+            "based on play or musical",
+            "sexual violence",
+            "lawyer",
+            "female protagonist",
+            "false accusations",
+            "woman lawyer",
+            "woman director",
+            "sexual assault",
+            "legal drama",
+            "corrupt legal system"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=tnhynwj29Ew"
     },
     {
         "tmdb_id": 1620682,
@@ -213427,6 +214338,42 @@
         ]
     },
     {
+        "tmdb_id": 665669,
+        "title": "Portrait of a Family",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "비광",
+        "imdb_id": "tt43678093",
+        "year": 2026,
+        "genres": [
+            "Crime",
+            "Drama"
+        ],
+        "rating": 6.2,
+        "vote_count": 5,
+        "runtime": 110,
+        "premiered": "2026-09-02",
+        "poster": "https://image.tmdb.org/t/p/w500/4JpwwQLDIXOYt3YwRszR3rkcwtk.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rywfsikFblSa0wVNbU0gTAywjcO.jpg",
+        "clearlogo": "",
+        "synopsis": "O jogador de beisebol Jung-gu e a estrela de cinema Nam-mi são um casal de celebridades que estão extremamente felizes em suas carreiras e casamento. Um dia, uma garota chamada Dong-ju aparece e a vida do casal é instantaneamente destruída. Sete anos depois, quando Dong-ju se envolve na morte de uma garota do ensino médio, Jung-gu e Nam-mi decidem travar uma batalha que não têm chance de vencer.",
+        "popularity": 1.2264,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "ko",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "baseball player",
+            "busan, south korea"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=xhuc8DG3Krk"
+    },
+    {
         "tmdb_id": 1516208,
         "title": "A Lista do Papai Noel",
         "date_added": "2026-11-17T10:30",
@@ -219912,6 +220859,40 @@
         ]
     },
     {
+        "tmdb_id": 1086037,
+        "title": "Long Day's Journey Into Night",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Long Day's Journey Into Night",
+        "imdb_id": "tt23130254",
+        "year": 2026,
+        "genres": [
+            "Drama"
+        ],
+        "rating": 7.417,
+        "vote_count": 6,
+        "runtime": 109,
+        "premiered": "2026-09-25",
+        "poster": "https://image.tmdb.org/t/p/w500/v7SiGIDOia5nSsOpMfC3KYUIjpP.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mVfJ7jiw2HD8nOGvF045ldkjrXQ.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/q3eguY9CaSyI0Da8AO7yMWCmvxo.png",
+        "synopsis": "Ao longo de um dia, um casal — Mary e James Tyrone — e seus dois filhos, Jamie e Edmund, lidam com a dependência de morfina de Mary e confrontam-se a respeito do passado em uma série de interações emocionalmente tensas e voláteis.",
+        "popularity": 1.0715,
+        "revenue": 0,
+        "trending": false,
+        "providers": [],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "based on play or musical"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=GS2tOk7htKI"
+    },
+    {
         "tmdb_id": 1163391,
         "title": "A Guerra Diante dos Meus Olhos",
         "date_added": "2025-10-01",
@@ -225531,6 +226512,42 @@
         ]
     },
     {
+        "tmdb_id": 1733257,
+        "title": "Juan Gabriel: Mi Primer Bellas Artes",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "Juan Gabriel: Mi Primer Bellas Artes",
+        "imdb_id": "tt43687205",
+        "year": 2026,
+        "genres": [
+            "Música",
+            "Documentário"
+        ],
+        "rating": 9.917,
+        "vote_count": 6,
+        "runtime": 102,
+        "premiered": "2026-08-28",
+        "poster": "https://image.tmdb.org/t/p/w500/x8Am9sMOpRpkQ5zt95kAF2RodWF.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5H2yLcrDz3f4BWlLdR3ifY5jzZy.jpg",
+        "clearlogo": "",
+        "synopsis": "Esse histórico concerto gravado no México retorna em uma nova edição remasterizada e reeditada com imagens das câmeras pessoais de Juan Gabriel e com imagem e som restaurados.",
+        "popularity": 0.9405,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Paramount Plus",
+            "Paramount+ Amazon Channel",
+            "Paramount Plus Premium"
+        ],
+        "original_language": "es",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [],
+        "popularity_updated": "2027-01-01T20:48:21.504290"
+    },
+    {
         "tmdb_id": 1126577,
         "popularity": 0.9383,
         "title": "Até que A Morte Nos Separe",
@@ -227617,6 +228634,48 @@
         "original_title": "Electra",
         "popularity_updated": "2027-01-01T16:51:51.585774",
         "keywords": []
+    },
+    {
+        "tmdb_id": 1550233,
+        "title": "The Christmas Writer",
+        "date_added": "2027-01-01T20:48",
+        "type": "movie",
+        "streams": [],
+        "original_title": "The Christmas Writer",
+        "imdb_id": "tt36590096",
+        "year": 2025,
+        "genres": [
+            "Comédia",
+            "Romance"
+        ],
+        "rating": 5.857,
+        "vote_count": 7,
+        "runtime": 95,
+        "premiered": "2025-11-16",
+        "poster": "https://image.tmdb.org/t/p/w500/tPsh88I7W1IpiHpQBQQQh69QIjK.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rlOq5iv7ZimzTICIr6QlmBmC920.jpg",
+        "clearlogo": "https://image.tmdb.org/t/p/w500/5smKXcilnfi12UY21zhCBolkIvQ.png",
+        "synopsis": "Quando uma autora lésbica de livros natalinos, que figura na lista de mais vendidos, é paralisada pelo bloqueio criativo, ela retorna à sua cidade natal em busca de inspiração - e a encontra na figura de uma encantadora mãe solteira dona da livraria local, forçando-a a escolher entre a vida que construiu e o amor que jamais imaginou.",
+        "popularity": 0.8861,
+        "revenue": 0,
+        "trending": false,
+        "providers": [
+            "Amazon Prime Video",
+            "Amazon Prime Video with Ads",
+            "Plex"
+        ],
+        "original_language": "en",
+        "status": "Released",
+        "collection": null,
+        "certification": "",
+        "keywords": [
+            "holiday",
+            "romance",
+            "christmas",
+            "lgbtq"
+        ],
+        "popularity_updated": "2027-01-01T20:48:21.504290",
+        "trailer": "plugin://plugin.video.youtube/?action=play_video&videoid=4mDFJ6a6APA"
     },
     {
         "tmdb_id": 1235192,
